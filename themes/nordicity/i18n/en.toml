@@ -1,0 +1,18 @@
+# Menu Items
+[about]
+other = "About"
+
+[who_we_are]
+other = "Who we are"
+
+[what_we_do]
+other = "What we do"
+
+[past_work]
+other = "Past work"
+
+[news_and_insights]
+other = "News & insights"
+
+[contact_us]
+other = "Contact us"

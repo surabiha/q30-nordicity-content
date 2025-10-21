@@ -1,0 +1,12 @@
+
+// nav 
+@mixin nav {
+    nav { 
+        ul {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+    }
+}

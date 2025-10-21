@@ -1,0 +1,11 @@
+{{ define "main" }}
+  {{ $image := resources.Get "images/gradient-bg" }}
+  <div class="hero-section">
+  <h1>We create innovative strategies for evolving industries’ success.</h1>
+  </div>
+  {{ .Content }}
+  {{ range site.RegularPages }}
+    <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+    {{ .Summary }}
+  {{ end }}
+{{ end }}

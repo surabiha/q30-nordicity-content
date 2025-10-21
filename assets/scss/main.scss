@@ -1,0 +1,60 @@
+@charset "UTF-8"; 
+
+// Font imports
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+// SCSS Files
+@import "breakpoints";
+@import "fonts";
+@import "global";
+@import "mixins";
+@import "reset";
+@import "vars";
+
+// Global styles
+
+
+body {
+    margin: $breakpoint-lg;
+}
+
+.container {
+    margin: $breakpoint-lg;  
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  font-family: $body-font;
+}
+
+a {
+    font-family: $body-font;
+}
+
+// nav styles
+.site-nav {
+    ul {
+        display: flex;
+        justify-content: space-between;
+        list-style: none;
+        padding: 0;
+    }
+}
+
+.site-nav ul li a {
+    text-decoration: none;
+    color: black;
+}
+
+#lang-socials-container {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.hero-section {
+    text-align: center;
+    padding-top: $padding-top-lg;
+    padding-bottom: $padding-btm-lg;
+
+}

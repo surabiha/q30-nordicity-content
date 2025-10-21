@@ -1,0 +1,33 @@
+<nav class="site-nav">
+    <ul>
+         <div>
+        {{ $image := resources.Get "images/site_logo.png" }}
+        <a href="{{ .Site.Home.RelPermalink }}"><img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt=""></a>
+        </div>
+        {{ range .Site.Menus.main }}
+        <li><a href="{{ .URL }}" class="{{ if $.IsMenuCurrent "main" . }}active{{ end }}">
+            {{ .Name }}
+        </a>
+        </li>
+        {{ end }}
+        <div id="lang-socials-container">
+            <div>
+             <ul id="lang-select">
+            {{ range $.Site.Home.AllTranslations }}
+            <li><a href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a></li>
+            {{ end }}
+            </ul>
+            </div>
+            <div id="socials">
+                {{ $image := resources.Get "images/facebook.png" }}
+                <a href=""><img src="{{ $image.RelPermalink}}" width="{{ $image.Width }}" height="{ $image.Height }" alt=""></a>
+
+                 {{ $image := resources.Get "images/twitter.png" }}
+                <a href=""><img src="{{ $image.RelPermalink}}" width="{{ $image.Width }}" height="{ $image.Height }" alt=""></a>
+
+                {{ $image := resources.Get "images/linkedin.png" }}
+                <a href=""><img src="{{ $image.RelPermalink}}" width="{{ $image.Width }}" height="{ $image.Height }" alt=""></a>
+            </div>
+        </div>
+    </ul>
+</nav>
