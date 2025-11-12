@@ -1,0 +1,82 @@
+
+// grid global variables
+$grid-max-width: 1320px;
+$grid-gap: 1rem;
+$grid-columns: 12;
+
+
+// grid system styles
+// Base grid styles are applied in the .cards-grid section below
+
+// mixin for responsive grid layout
+@mixin responsive-grid($columns-mobile, $columns-sm, $columns-md, $columns-lg) {
+    grid-template-columns: repeat($columns-mobile, 1fr); // Mobile default
+    
+    @media (min-width: 640px) {
+        grid-template-columns: repeat($columns-sm, 1fr);
+    }
+
+    @media (min-width: 768px) {
+        grid-template-columns: repeat($columns-md, 1fr);
+    }
+
+    @media (min-width: 1024px) {
+        grid-template-columns: repeat($columns-lg, 1fr);
+    } 
+}
+
+// layout classes
+.layout--2col {
+    @include responsive-grid(1, 1, 2, 2);
+}
+
+.layout--3col {
+    @include responsive-grid(1, 1, 2, 3);
+}
+
+.layout--4col {
+    @include responsive-grid(1, 1, 2, 4);
+}
+
+// card style for who we are section
+.cards-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $grid-gap;
+    margin-inline: auto;
+    width: 100%;
+    padding: 1rem;
+    box-sizing: border-box;
+    
+    // Override for specific breakpoints
+    @media (min-width: 768px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: 1024px) {
+        grid-template-columns: repeat(4, 1fr);
+        max-width: $grid-max-width;
+    }
+    
+    // Ensure cards don't have conflicting widths
+    > article.card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0; // Allow cards to shrink below content size
+        box-sizing: border-box;
+        
+        // Ensure images are responsive
+        img {
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+            display: block;
+        }
+        
+        h3, p {
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+    }
+}
+

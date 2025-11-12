@@ -2,112 +2,112 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>//localhost:1313/fr/about-us/</loc>
+    <loc>//localhost:61076/fr/about-us/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="//localhost:1313/about-us/"
+                href="//localhost:61076/about-us/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="//localhost:1313/fr/about-us/"
+                href="//localhost:61076/fr/about-us/"
                 />
   </url><url>
-    <loc>//localhost:1313/fr/contact-us/</loc>
+    <loc>//localhost:61076/fr/contact-us/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="//localhost:1313/contact-us/"
+                href="//localhost:61076/contact-us/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="//localhost:1313/fr/contact-us/"
+                href="//localhost:61076/fr/contact-us/"
                 />
   </url><url>
-    <loc>//localhost:1313/fr/news--insights/</loc>
+    <loc>//localhost:61076/fr/news--insights/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="//localhost:1313/news--insights/"
+                href="//localhost:61076/news--insights/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="//localhost:1313/fr/news--insights/"
+                href="//localhost:61076/fr/news--insights/"
                 />
   </url><url>
-    <loc>//localhost:1313/fr/past-work/</loc>
+    <loc>//localhost:61076/fr/past-work/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="//localhost:1313/past-work/"
+                href="//localhost:61076/past-work/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="//localhost:1313/fr/past-work/"
+                href="//localhost:61076/fr/past-work/"
                 />
   </url><url>
-    <loc>//localhost:1313/fr/what-we-do/</loc>
+    <loc>//localhost:61076/fr/what-we-do/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="//localhost:1313/what-we-do/"
+                href="//localhost:61076/what-we-do/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="//localhost:1313/fr/what-we-do/"
+                href="//localhost:61076/fr/what-we-do/"
                 />
   </url><url>
-    <loc>//localhost:1313/fr/who-we-are/</loc>
+    <loc>//localhost:61076/fr/who-we-are/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="//localhost:1313/who-we-are/"
+                href="//localhost:61076/who-we-are/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="//localhost:1313/fr/who-we-are/"
+                href="//localhost:61076/fr/who-we-are/"
                 />
   </url><url>
-    <loc>//localhost:1313/fr/categories/</loc>
+    <loc>//localhost:61076/fr/categories/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="//localhost:1313/categories/"
+                href="//localhost:61076/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="//localhost:1313/fr/categories/"
+                href="//localhost:61076/fr/categories/"
                 />
   </url><url>
-    <loc>//localhost:1313/fr/</loc>
+    <loc>//localhost:61076/fr/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="//localhost:1313/"
+                href="//localhost:61076/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="//localhost:1313/fr/"
+                href="//localhost:61076/fr/"
                 />
   </url><url>
-    <loc>//localhost:1313/fr/tags/</loc>
+    <loc>//localhost:61076/fr/tags/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="//localhost:1313/tags/"
+                href="//localhost:61076/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="fr"
-                href="//localhost:1313/fr/tags/"
+                href="//localhost:61076/fr/tags/"
                 />
   </url>
 </urlset>

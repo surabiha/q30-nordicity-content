@@ -6,8 +6,10 @@
 
 // SCSS Files
 @import "breakpoints";
+@import "card";
 @import "fonts";
 @import "global";
+@import "grid";
 @import "mixins";
 @import "reset";
 @import "vars";
@@ -33,23 +35,162 @@ a {
 
 // nav styles
 .site-nav {
-    ul {
+
         display: flex;
         justify-content: space-between;
+        align-items: center;
         list-style: none;
         padding: 0;
-    }
+        gap: 1rem;
 }
 
-.site-nav ul li a {
-    text-decoration: none;
-    color: black;
+#nav-links-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
 }
 
-#lang-socials-container {
+#page-links {
     display: flex;
     flex-direction: row;
     gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    
+    li {
+        list-style: none;
+    }
+    
+    a {
+        text-decoration: none;
+        color: black;
+    }
+}
+
+#lang-select {
+    ul {
+        display: flex;
+        flex-direction: row;
+        gap: 0.5rem;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    
+    li {
+        display: inline-block;
+    }
+    
+    a {
+        text-decoration: none;
+        color: black;
+    }
+}
+
+#socials {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+
+    li {
+        display: inline-block;
+    }
+
+    a {
+        text-decoration: none;
+        color: black;
+    }
+}
+
+// AIDEV-NOTE: Mobile menu toggle button - hamburger icon with 3 lines
+#mobile-menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    z-index: 1000;
+}
+
+#mobile-menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: black;
+    margin: 5px 0;
+    transition: 0.3s;
+}
+
+#mobile-menu-toggle.active span:nth-child(1) {
+    transform: rotate(-45deg) translate(-5px, 6px);
+}
+
+#mobile-menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+#mobile-menu-toggle.active span:nth-child(3) {
+    transform: rotate(45deg) translate(-5px, -6px);
+}
+
+// AIDEV-NOTE: Responsive nav - mobile menu for tablet and below (768px)
+@media (max-width: 768px) {
+    .site-nav {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+    }
+    
+    #mobile-menu-toggle {
+        display: block;
+    }
+    
+    #nav-links-container {
+        display: none;
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 80%;
+        max-width: 400px;
+        height: 100vh;
+        background-color: white;
+        flex-direction: column;
+        padding: 2rem;
+        box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
+        z-index: 999;
+        overflow-y: auto;
+    }
+    
+    #nav-links-container.active {
+        display: flex;
+    }
+    
+    #page-links {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    #other-links-container {
+        flex-direction: column;
+        gap: 1.5rem;
+        margin-top: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        margin: $breakpoint-sm;
+    }
+    
+    .container {
+        margin: $breakpoint-sm;
+    }
+    
+    #nav-links-container {
+        width: 90%;
+    }
 }
 
 .hero-section {

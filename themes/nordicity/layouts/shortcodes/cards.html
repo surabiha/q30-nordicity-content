@@ -1,0 +1,8 @@
+
+    <article class="card">
+    {{ if .Get "img" }}
+      <img src="{{ .Get "img" }}" alt="{{ .Get "alt" }}" class="card-img">
+    {{ end }}
+    <h3>{{ .Get "title" }}</h3>
+    <p>{{ .Get "desc" }}</p>
+    </article>

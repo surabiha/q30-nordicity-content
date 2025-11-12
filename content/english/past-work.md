@@ -16,7 +16,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce sed urna at tellu
 {{< figure
   src="/images/about-img.jpg"
   alt="Person using a laptop and phone"
-  link="https://www.nps.gov/zion/index.htm"
   caption=""
   class="ma0 w-75"
   height="288"

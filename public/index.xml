@@ -2,52 +2,52 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Nordicity Site</title>
-    <link>//localhost:1313/</link>
+    <link>//localhost:61076/</link>
     <description>Recent content on Nordicity Site</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <atom:link href="//localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="//localhost:61076/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title></title>
-      <link>//localhost:1313/about-us/</link>
+      <link>//localhost:61076/about-us/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/about-us/</guid>
-      <description>&lt;h1 id=&#34;about-us&#34;&gt;About Us&lt;/h1&gt;&#xA;&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce sed urna at tellus luctus faucibus. Integer rutrum mi at lectus semper, eu aliquam mi commodo. Curabitur hendrerit libero vestibulum mattis cursus.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;//localhost:1313/images/about-img.jpg&#34; alt=&#34;Person using a laptop and phone&#34; title=&#34;Laptop&#34;&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;about-nordicity&#34;&gt;About Nordicity&lt;/h2&gt;&#xA;&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce sed urna at tellus luctus faucibus. Integer rutrum mi at lectus semper, eu aliquam mi commodo. Curabitur hendrerit libero vestibulum mattis cursus. Aliquam iaculis ornare erat eu interdum. Sed quis ultrices velit. Curabitur vitae quam dui. Nullam pellentesque mauris sit amet urna dictum, ac bibendum arcu sodales. Phasellus convallis accumsan enim eu congue. Sed ullamcorper viverra mi, quis efficitur sapien efficitur ac.&lt;br&gt;&#xA;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce sed urna at tellus luctus faucibus. Integer rutrum mi at lectus semper, eu aliquam mi commodo. Curabitur hendrerit libero vestibulum mattis cursus. Aliquam iaculis ornare erat eu interdum. Sed quis ultrices velit. Curabitur vitae quam dui. Nullam pellentesque mauris sit amet urna dictum, ac bibendum arcu sodales. Phasellus convallis accumsan enim eu congue. Sed ullamcorper viverra mi, quis efficitur sapien efficitur ac.&lt;br&gt;&#xA;Nulla ornare ac leo eget porttitor. Quisque pulvinar dapibus eros nec feugiat. In ultricies risus eros, in suscipit urna maximus vitae. Nam eleifend tortor est, vel vestibulum nisi iaculis ac. Morbi et elit non neque mollis consectetur. Vestibulum mollis dolor lorem. Nullam a commodo metus, eu pulvinar ipsum. Aliquam ullamcorper laoreet odio in imperdiet. Aliquam laoreet aliquet euismod. Pellentesque massa lorem, viverra at dui non, molestie dignissim leo. Aenean eget dolor semper, feugiat lectus sed, dignissim nulla. Nulla semper sapien eu nunc sodales, eget convallis felis gravida. Integer sagittis tellus nisl, at pretium risus suscipit ornare. Cras accumsan turpis eu posuere euismod. Nunc vitae libero dolor.&lt;br&gt;&#xA;Nam semper tellus quis turpis cursus porta. Mauris sagittis magna odio, et ullamcorper quam sollicitudin vel. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec justo et nibh dapibus faucibus. Curabitur hendrerit viverra volutpat. Donec lectus leo, vulputate eu volutpat fringilla, mattis eget nisl. Donec ultricies, mi at auctor vulputate, tortor neque auctor tortor, cursus congue odio ipsum non augue. Nunc tincidunt vulputate ultrices.&lt;/p&gt;</description>
+      <guid>//localhost:61076/about-us/</guid>
+      <description>&lt;h1 id=&#34;about-us&#34;&gt;About Us&lt;/h1&gt;&#xA;&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce sed urna at tellus luctus faucibus. Integer rutrum mi at lectus semper, eu aliquam mi commodo. Curabitur hendrerit libero vestibulum mattis cursus.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;//localhost:61076/images/about-img.jpg&#34; alt=&#34;Person using a laptop and phone&#34; title=&#34;Laptop&#34;&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;about-nordicity&#34;&gt;About Nordicity&lt;/h2&gt;&#xA;&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce sed urna at tellus luctus faucibus. Integer rutrum mi at lectus semper, eu aliquam mi commodo. Curabitur hendrerit libero vestibulum mattis cursus. Aliquam iaculis ornare erat eu interdum. Sed quis ultrices velit. Curabitur vitae quam dui. Nullam pellentesque mauris sit amet urna dictum, ac bibendum arcu sodales. Phasellus convallis accumsan enim eu congue. Sed ullamcorper viverra mi, quis efficitur sapien efficitur ac.&lt;br&gt;&#xA;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce sed urna at tellus luctus faucibus. Integer rutrum mi at lectus semper, eu aliquam mi commodo. Curabitur hendrerit libero vestibulum mattis cursus. Aliquam iaculis ornare erat eu interdum. Sed quis ultrices velit. Curabitur vitae quam dui. Nullam pellentesque mauris sit amet urna dictum, ac bibendum arcu sodales. Phasellus convallis accumsan enim eu congue. Sed ullamcorper viverra mi, quis efficitur sapien efficitur ac.&lt;br&gt;&#xA;Nulla ornare ac leo eget porttitor. Quisque pulvinar dapibus eros nec feugiat. In ultricies risus eros, in suscipit urna maximus vitae. Nam eleifend tortor est, vel vestibulum nisi iaculis ac. Morbi et elit non neque mollis consectetur. Vestibulum mollis dolor lorem. Nullam a commodo metus, eu pulvinar ipsum. Aliquam ullamcorper laoreet odio in imperdiet. Aliquam laoreet aliquet euismod. Pellentesque massa lorem, viverra at dui non, molestie dignissim leo. Aenean eget dolor semper, feugiat lectus sed, dignissim nulla. Nulla semper sapien eu nunc sodales, eget convallis felis gravida. Integer sagittis tellus nisl, at pretium risus suscipit ornare. Cras accumsan turpis eu posuere euismod. Nunc vitae libero dolor.&lt;br&gt;&#xA;Nam semper tellus quis turpis cursus porta. Mauris sagittis magna odio, et ullamcorper quam sollicitudin vel. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec justo et nibh dapibus faucibus. Curabitur hendrerit viverra volutpat. Donec lectus leo, vulputate eu volutpat fringilla, mattis eget nisl. Donec ultricies, mi at auctor vulputate, tortor neque auctor tortor, cursus congue odio ipsum non augue. Nunc tincidunt vulputate ultrices.&lt;/p&gt;</description>
     </item>
     <item>
       <title></title>
-      <link>//localhost:1313/contact-us/</link>
+      <link>//localhost:61076/contact-us/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/contact-us/</guid>
+      <guid>//localhost:61076/contact-us/</guid>
       <description></description>
     </item>
     <item>
       <title></title>
-      <link>//localhost:1313/news--insights/</link>
+      <link>//localhost:61076/news--insights/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/news--insights/</guid>
-      <description></description>
+      <guid>//localhost:61076/news--insights/</guid>
+      <description>&lt;h1 id=&#34;news--insights&#34;&gt;News &amp;amp; insights&lt;/h1&gt;&#xA;&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce sed urna at tellus luctus faucibus. Integer rutrum mi at lectus semper, eu aliquam mi commodo. Curabitur hendrerit libero vestibulum mattis cursus. Aliquam iaculis ornare erat eu interdum.&lt;/p&gt;&#xA;&lt;figure class=&#34;ma0 w-75&#34;&gt;&lt;a href=&#34;https://www.nps.gov/zion/index.htm&#34;&gt;&lt;img src=&#34;//localhost:61076/images/about-img.jpg&#34;&#xA;    alt=&#34;Person using a laptop and phone&#34; height=&#34;193&#34;&gt;&lt;/a&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;h2 id=&#34;project-title-lorem-ipsum-dolor-sit-amet-consec&#34;&gt;Project title lorem ipsum dolor sit amet consec&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Author:&lt;/strong&gt; Person’s Name&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;News type:&lt;/strong&gt; Nordicity announcements&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Date:&lt;/strong&gt; September 6, 2024&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Tags:&lt;/strong&gt; Tag , Tag , Tag&lt;/p&gt;</description>
     </item>
     <item>
       <title></title>
-      <link>//localhost:1313/past-work/</link>
+      <link>//localhost:61076/past-work/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/past-work/</guid>
-      <description>&lt;h1 id=&#34;past-work&#34;&gt;Past work&lt;/h1&gt;&#xA;&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce sed urna at tellus luctus faucibus. Integer rutrum mi at lectus semper, eu aliquam mi commodo. Curabitur hendrerit libero vestibulum mattis cursus. Aliquam iaculis ornare erat eu interdum.&lt;/p&gt;&#xA;&lt;h2 id=&#34;featured-work&#34;&gt;Featured work&lt;/h2&gt;&#xA;&lt;p&gt;&amp;lt;img src=&amp;quot;{{ &amp;ldquo;/images/about-img.jpg&amp;rdquo; | relURL }}&amp;quot; width=&amp;ldquo;200&amp;rdquo; height=&amp;ldquo;100&amp;rdquo;&amp;gt;&lt;/p&gt;</description>
+      <guid>//localhost:61076/past-work/</guid>
+      <description>&lt;h1 id=&#34;past-work&#34;&gt;Past work&lt;/h1&gt;&#xA;&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce sed urna at tellus luctus faucibus. Integer rutrum mi at lectus semper, eu aliquam mi commodo. Curabitur hendrerit libero vestibulum mattis cursus. Aliquam iaculis ornare erat eu interdum.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;featured-work&#34;&gt;Featured work&lt;/h2&gt;&#xA;&lt;figure class=&#34;ma0 w-75&#34;&gt;&lt;a href=&#34;https://www.nps.gov/zion/index.htm&#34;&gt;&lt;img src=&#34;//localhost:61076/images/about-img.jpg&#34;&#xA;    alt=&#34;Person using a laptop and phone&#34; height=&#34;288&#34;&gt;&lt;/a&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;h3 id=&#34;long-form-project-summary-has-a-feature-image-and-a-button-linking-to-a-separate-project-detail-page&#34;&gt;Long form project summary has a feature image and a button linking to a separate project detail page&lt;/h3&gt;&#xA;&lt;p&gt;Short description lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus sit amet commodo sapien. In non velit ut urna tristique pellentesque ac quis nisi. Pellentesque pretium leo non rhoncus vestibulum. Phasellus dictum hendrerit aliquam.&lt;/p&gt;</description>
     </item>
     <item>
       <title></title>
-      <link>//localhost:1313/what-we-do/</link>
+      <link>//localhost:61076/what-we-do/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/what-we-do/</guid>
-      <description></description>
+      <guid>//localhost:61076/what-we-do/</guid>
+      <description>&lt;h1 id=&#34;what-we-do&#34;&gt;What we do&lt;/h1&gt;&#xA;&lt;p&gt;We work on awesome projects for great clients. Our team has deep and diverse expertise across regions, subjects, and jurisdictions. No matter what your question is, we can work with you to craft a meaningful approach.&lt;/p&gt;&#xA;&lt;h2 id=&#34;our-services&#34;&gt;Our services&lt;/h2&gt;&#xA;&lt;p&gt;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed lacus arcu, pretium sit amet eros in, rhoncus dignissim felis. In luctus lorem vel volutpat mollis.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Facility plans &amp;amp; feasibility assessments&lt;/p&gt;</description>
     </item>
     <item>
       <title></title>
-      <link>//localhost:1313/who-we-are/</link>
+      <link>//localhost:61076/who-we-are/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/who-we-are/</guid>
-      <description></description>
+      <guid>//localhost:61076/who-we-are/</guid>
+      <description>&lt;h1 id=&#34;who-we-are&#34;&gt;Who we are&lt;/h1&gt;&#xA;&lt;p&gt;Brief intro about their people and how happy they are about them. Our team has deep and diverse expertise across regions, subjects, and jurisdictions. No matter what your question is, we can work with you to craft a meaningful approach.&lt;/p&gt;&#xA;&lt;h2 id=&#34;nordicity-staff-experts&#34;&gt;Nordicity staff experts&lt;/h2&gt;&#xA;&lt;section class=&#34;cards-grid&#34;&gt;&#xA;  &#xA;&#xA;    &lt;article class=&#34;card&#34;&gt;&#xA;    &#xA;      &lt;img src=&#34;//localhost:61076/images/team-member.jpg&#34; alt=&#34;&#34; class=&#34;card-img&#34;&gt;&#xA;    &#xA;    &lt;h3&gt;team member&lt;/h3&gt;&#xA;    &lt;p&gt;this is an image of a team member&lt;/p&gt;&#xA;    &lt;/article&gt;&#xA;&#xA;&#xA;&#xA;&#xA;    &lt;article class=&#34;card&#34;&gt;&#xA;    &#xA;      &lt;img src=&#34;//localhost:61076/images/team-member.jpg&#34; alt=&#34;&#34; class=&#34;card-img&#34;&gt;&#xA;    &#xA;    &lt;h3&gt;team member&lt;/h3&gt;&#xA;    &lt;p&gt;this is an image of a team member&lt;/p&gt;&#xA;    &lt;/article&gt;&#xA;&#xA;&#xA;&#xA;&#xA;    &lt;article class=&#34;card&#34;&gt;&#xA;    &#xA;      &lt;img src=&#34;//localhost:61076/images/team-member.jpg&#34; alt=&#34;&#34; class=&#34;card-img&#34;&gt;&#xA;    &#xA;    &lt;h3&gt;team member&lt;/h3&gt;&#xA;    &lt;p&gt;this is an image of a team member&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
