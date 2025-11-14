@@ -9,7 +9,13 @@ menu:
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce sed urna at tellus luctus faucibus. Integer rutrum mi at lectus semper, eu aliquam mi commodo. Curabitur hendrerit libero vestibulum mattis cursus.
 
-![Person using a laptop and phone](/images/about-img.jpg "Laptop")
+{{< figure
+  src="/images/about-img.jpg"
+  alt="Person using a laptop and phone"
+  caption=""
+  class="ma0 w-75"
+  height="auto"
+>}}
 
 ## About Nordicity
 

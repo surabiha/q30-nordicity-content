@@ -18,7 +18,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce sed urna at tellu
   alt="Person using a laptop and phone"
   caption=""
   class="ma0 w-75"
-  height="288"
+  height="auto"
 >}}
 
 ### Long form project summary has a feature image and a button linking to a separate project detail page 
